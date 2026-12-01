@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+<title>Kalkulator</title>
+<meta charset="utf-8">
+<link rel="stylesheet" href="styl_kalkulator.css">
+</head>
+
+<body>
+<header>
+<h1>Narzędzia Programistyczne i Finansowe</h1>
+</header>
+
+<main id="glowny-panel">
+
+<fieldset>
+<form id="kalkulator-form">
+
+<fieldset>
+<legend>Kalkulator wynagrodzenia brutto-netto</legend>
+<input type="number" placeholder="Wpisz kwotę w PLN" id="kwota-brutto">
+<select name="umowa" id="umowa">
+<option value="o_prace">Umowa o pracę</option>
+<option value="zlecenie">Umowa zlecenie</option>
+<option value="o_dzielo">Umowa o dzieło</option>
+</select>
+<input type="radio" name="typ_pracy" id="stacjonarna">Praca Stacjonarna
+<input type="radio" name="typ_pracy" id="zdalna">Praca Zdalna
+</fieldset>
+
+<input type="submit" value="Oblicz">
+<input type="reset" value="Resetuj">
+<p id="wynik" style="font-weight: bold; font-size: 18px; margin-top: 15px"></p>
+</form>
+</fieldset>
+
+<section class="alert-info">
+<h2>Ważny komunikat!</h2>
+<p>W bieżącym roku podatkowym (2026) stawki podatku dochodowego od osób fizycznych (PIT) według skali podatkowej pozostają bez zmian w porównaniu do lat ubiegłych.</p>
+</section>
+
+</main>
+
+<footer>Wszelkie prawa zastrzeżone. Panel przygotował: Dawid</footer>
+
+<script src="skrypt.js"></script>
+
+</body>
+
+</html>
